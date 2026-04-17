@@ -1,0 +1,12 @@
+[project]
+name = "mathlib"
+version = "0.1.0"
+description = "Performs basic math calculation"
+authors = [{ name = "Your Name" }]
+readme = "README.md"
+license = { text = "MIT" }
+dependencies = []
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

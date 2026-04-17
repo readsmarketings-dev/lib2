@@ -1,0 +1,1 @@
+from .core import add,multiply,devidef,devidei,mod,sub

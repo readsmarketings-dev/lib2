@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: mathlib
+Version: 0.1.0
+Summary: Performs basic math calculation
+Author: Your Name
+License: MIT
+Description-Content-Type: text/markdown
+
+# MathLib
+
+A Python library that performs basic math calculation.
+
+## Installation
+pip install mathlib
+
+## Usage
+from mathlib import add
+
+print(add(2,3))
+
+## License
+MIT
